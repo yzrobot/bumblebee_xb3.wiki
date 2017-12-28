@@ -1,4 +1,4 @@
-Forked from ![https://github.com/anshulpaigwar/ROS-queries-and-solutions.wiki.git](https://github.com/anshulpaigwar/ROS-queries-and-solutions.wiki.git)
+Forked from [https://github.com/anshulpaigwar/ROS-queries-and-solutions.wiki.git](https://github.com/anshulpaigwar/ROS-queries-and-solutions.wiki.git)
 
 # Pointclouds generation using Point Grey Bumblebee XB3:
 ![Bumblebee XB3](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/bumblebee.jpg)
